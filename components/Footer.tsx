@@ -14,7 +14,7 @@ const Footer = () => {
     },
     {
       icon: <Linkedin className="h-5 w-5" />,
-      href: "https://linkedin.com/in/koushik-gantyada",
+      href: "https://www.linkedin.com/in/koushik-gantyada-461009241/",
       label: "LinkedIn"
     },
     {
